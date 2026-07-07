@@ -1,0 +1,281 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>مطعم فهيمة - لقمة سخنة في السريع</title>
+    <!-- ربط ملف الـ CSS الحقيقي من الفولدر عندك -->
+    <link rel="stylesheet" href="css/فهيمه.css" />
+    <!-- ربط خطوط جوجل لشكل خط احترافي -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;700;900&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <body>
+    <!-- الهيدر / رأس الصفحة -->
+    <header>
+      <div class="container header-container">
+        <div class="logo">
+          <h1>فهيمة<span>Restaurant</span></h1>
+          <p class="slogan">لقمة سخنة في السريع 🔥</p>
+        </div>
+        <nav>
+          <a href="#about">عن المطعم</a>
+          <a href="#menu">المنيو</a>
+          <a href="#contact">اتصل بنا</a>
+        </nav>
+      </div>
+    </header>
+
+    <!-- القسم الترحيبي (Hero Section) -->
+    <section class="hero">
+      <div class="hero-overlay"></div>
+      <div class="hero-content">
+        <h2>بمناسبة الإفـتـتـاح 🎉</h2>
+        <p>
+          أهلاً بكم في مطعم فهيمة، بنقدملكم أحلى وأسرع أكل شرقي، مشويات، صواني،
+          وكومبوهات في دمياط الجديدة بطعم زمان وجودة دلوقتي!
+        </p>
+        <a href="tel:01006317859" class="btn">اطلب دليفري الآن 📞</a>
+      </div>
+    </section>
+
+    <!-- قسم عن المطعم ومواعيد العمل -->
+    <section id="about" class="about-section container">
+      <div class="about-card">
+        <h3>مواعيد العمل ⏰</h3>
+        <p>
+          نعمل يومياً من الساعة <strong>10:00 صباحاً</strong> وحتى الساعة
+          <strong>2:00 بعد منتصف الليل</strong>.
+        </p>
+      </div>
+      <div class="about-card">
+        <h3>تجهيز الحفلات والصواني 🍗</h3>
+        <p>
+          يوجد لدينا جميع أنواع التجهيزات والمشويات، وصواني العائلات اللمّة،
+          والاستعداد التام للحفلات والوجبات والمناسبات.
+        </p>
+      </div>
+    </section>
+
+    <!-- قسم المنيو (Menu) -->
+    <section id="menu" class="menu-section">
+      <div class="container">
+        <h2 class="section-title">منيو فهيمة المكتمل 📋</h2>
+
+        <!-- 1. بلوك ركن السندوتشات -->
+        <div class="section-block">
+          <div class="menu-list-side">
+            <h3>
+              🍟 ركن السندوتشات
+              <small
+                style="
+                  color: var(--secondary-color);
+                  font-size: 14px;
+                  float: left;
+                  margin-top: 5px;
+                "
+                >(متوفر عيش بلدي / فينو 🥖)</small
+              >
+            </h3>
+            <div class="menu-grid wide-grid">
+              <div class="menu-item">
+                <span class="item-name">سندوتش كبدة</span
+                ><span class="item-price">20 ج</span>
+              </div>
+              <div class="menu-item">
+                <span class="item-name">سندوتش سجق</span
+                ><span class="item-price">25 ج</span>
+              </div>
+              <div class="menu-item">
+                <span class="item-name">سندوتش كفتة لحمة</span
+                ><span class="item-price">35 ج</span>
+              </div>
+              <div class="menu-item">
+                <span class="item-name">سندوتش كفتة فراخ</span
+                ><span class="item-price">35 ج</span>
+              </div>
+              <div class="menu-item">
+                <span class="item-name">سندوتش حواوشي</span
+                ><span class="item-price">35 ج</span>
+              </div>
+              <div class="menu-item">
+                <span class="item-name">سندوتش شيش</span
+                ><span class="item-price">35 ج</span>
+              </div>
+              <div class="menu-item">
+                <span class="item-name">سندوتش بطاطس</span
+                ><span class="item-price">20 ج</span>
+              </div>
+              <div class="menu-item">
+                <span class="item-name">سندوتش حلو</span
+                ><span class="item-price">20 ج</span>
+              </div>
+              <div class="menu-item">
+                <span class="item-name">سندوتش جبنة رومي</span
+                ><span class="item-price">25 ج</span>
+              </div>
+            </div>
+          </div>
+          <div class="menu-image-side">
+            <img src="images/سندوتشات كبده.jpg" alt="سندوتشات مطعم فهيمة" />
+          </div>
+        </div>
+
+        <!-- 2. بلوك صواني لِمّة الغاليين (الجديد) -->
+        <div class="section-block reverse">
+          <div class="menu-list-side">
+            <h3>🥘 صواني لِمّة الغاليين (توفير وميكس مشكل)</h3>
+            <div class="menu-grid">
+              <div class="menu-item">
+                <span class="item-name"
+                  >صينية 1 كيلو مشكل
+                  <small
+                    >(شيش طاووق + فراخ مشوية + كفتة فراخ + كفتة لحمة) + أرز
+                    بسمتي + سلطة + طحينة + لتر بيبسي</small
+                  ></span
+                >
+                <span class="item-price">450 ج</span>
+              </div>
+              <div class="menu-item">
+                <span class="item-name"
+                  >صينية 2 كيلو مشكل
+                  <small
+                    >(شيش طاووق + فراخ مشوية + كفتة فراخ + كفتة لحمة) + أرز
+                    بسمتي + سلطة + طحينة + لتر بيبسي</small
+                  ></span
+                >
+                <span class="item-price">850 ج</span>
+              </div>
+            </div>
+          </div>
+          <div class="menu-image-side">
+            <img src="images/العرض.jpeg" alt="صواني مشويات مطعم فهيمة" />
+          </div>
+        </div>
+
+        <!-- 3. بلوك كومبوهات فهيمة -->
+        <div class="section-block">
+          <div class="menu-list-side">
+            <h3>✨ كومبوهات فهيمة (توفير وشبع)</h3>
+            <div class="menu-grid">
+              <div class="menu-item">
+                <span class="item-name"
+                  >كومبو اقتصادى <small>(2 كبدة + سجق + بطاطس)</small></span
+                >
+                <span class="item-price">75 ج</span>
+              </div>
+              <div class="menu-item">
+                <span class="item-name"
+                  >كومبو ميكس <small>(كبدة + سجق + كفتة + بطاطس)</small></span
+                >
+                <span class="item-price">90 ج</span>
+              </div>
+              <div class="menu-item">
+                <span class="item-name"
+                  >كومبو مخصوص <small>(كبدة + سجق + كفتة + حواوشي)</small></span
+                >
+                <span class="item-price">105 ج</span>
+              </div>
+            </div>
+          </div>
+          <div class="menu-image-side">
+            <img src="images/الكومبو.jpeg" alt="كومبوهات مطعم فهيمة" />
+          </div>
+        </div>
+
+        <!-- 4. بلوك ركن الوجبات والريزو -->
+        <div class="section-block reverse">
+          <div class="menu-list-side">
+            <h3>🍗 ركن الوجبات والريزو</h3>
+            <div class="menu-grid">
+              <div class="menu-item">
+                <span class="item-name">وجبة ريزو</span
+                ><span class="item-price">90 ج</span>
+              </div>
+              <div class="menu-item">
+                <span class="item-name"
+                  >وجبة فراخ صدر <small>(أرز + سلطة + بطاطس)</small></span
+                >
+                <span class="item-price">110 ج</span>
+              </div>
+              <div class="menu-item">
+                <span class="item-name"
+                  >وجبة كفتة <small>(أرز + سلطة + طحينة + بطاطس)</small></span
+                >
+                <span class="item-price">120 ج</span>
+              </div>
+              <div class="menu-item">
+                <span class="item-name">وجبة ميكس جريل مشوي</span
+                ><span class="item-price">150 ج</span>
+              </div>
+            </div>
+          </div>
+          <div class="menu-image-side">
+            <img src="images/وجبات.jpg" alt="وجبات مطعم فهيمة" />
+          </div>
+        </div>
+
+        <!-- 5. بلوك المقبلات والمشروبات -->
+        <div class="section-block">
+          <div class="menu-list-side">
+            <h3>🥤 المقبلات والمشروبات</h3>
+            <div class="menu-grid">
+              <div class="menu-item">
+                <span class="item-name">طبق بطاطس</span
+                ><span class="item-price">25 ج</span>
+              </div>
+              <div class="menu-item">
+                <span class="item-name">بيج كولا</span
+                ><span class="item-price">15 ج</span>
+              </div>
+              <div class="menu-item">
+                <span class="item-name">مياه معدنية</span
+                ><span class="item-price">10 ج</span>
+              </div>
+            </div>
+          </div>
+          <div class="menu-image-side">
+            <img src="images/المقبلات.jpeg" alt="مشروبات ومقبلات" />
+          </div>
+        </div>
+
+        <!-- 6. بلوك ركن خدمات الشوي -->
+        <div class="section-block reverse">
+          <div class="menu-list-side">
+            <h3>🔥 ركن خدمات الشوي</h3>
+            <div class="menu-grid">
+              <div class="menu-item">
+                <span class="item-name">شوي فرخة</span
+                ><span class="item-price">70 ج</span>
+              </div>
+              <div class="menu-item">
+                <span class="item-name">شوي كيلو كفتة</span
+                ><span class="item-price">70 ج</span>
+              </div>
+            </div>
+          </div>
+          <div class="menu-image-side">
+            <img src="images/شوي.jpg" alt="مشويات فهيمة" />
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- قسم الاتصال والتفاصيل -->
+    <footer id="contact">
+      <div class="container footer-content">
+        <h3>للطب والتوصيل وسرعة الاستجابة 🛵</h3>
+        <p class="phone-number">📱 <a href="tel:01006317859">01006317859</a></p>
+        <p class="address">
+          📍 دمياط الجديدة - المركزية - بجوار محل الجحر للفاكهة
+        </p>
+        <hr />
+        <p class="rights">© 2026 مطعم فهيمة. كل الحقوق محفوظة.</p>
+      </div>
+    </footer>
+  </body>
+</html>
